@@ -1,4 +1,4 @@
- ### Table of Contents
+### Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
     * [Gameplay Mechanics](#gameplay-mechanics)
