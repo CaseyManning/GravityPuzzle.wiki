@@ -83,10 +83,11 @@ Gravity Switches - 2d
 #### Week 2
 
 Menu and Level Select - 2d  
+Level Design - 3d
 
 #### Week 3
 
-Level Design  - 5d
+Level Design - 5d
 
 #### Week 4
 
