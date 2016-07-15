@@ -69,8 +69,8 @@ Player controls & collisions - 2d
 Gravity switches - 2d  
 Objectives - 3d  
 Menu and level select - 3d  
-Art and Animations - 3d  
-Level Design  - 10d
+Art and Animations - 5d  
+Level Design  - 14d
 
 
 
@@ -82,8 +82,8 @@ Gravity Switches - 2d
 
 #### Week 2
 
-Menu and Level Select - 2d  
-Level Design - 3d
+Menu and Level Select - 1d  
+Level Design - 4d
 
 #### Week 3
 
@@ -91,8 +91,7 @@ Level Design - 5d
 
 #### Week 4
 
-Art and Animations - 4d  
-Menu and Level Select - 1d  
+Art and Animations - 5d    
 
 #### Week 5
 
