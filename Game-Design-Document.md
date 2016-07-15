@@ -80,10 +80,8 @@ Player controls & collisions - 2d
 Gravity Switches - 2d  
 
 
-
 #### Week 2
 
-Objectives - 3d   
 Menu and Level Select - 2d  
 
 #### Week 3
