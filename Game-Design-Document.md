@@ -88,7 +88,7 @@ Level Design - 4d
 
 #### Week 3
 
-Automated Level Generation - 5d
+Automated Level Generation - 5d  
 If level generation turns out well, will reschedule next week for improvements
 
 #### Week 4
