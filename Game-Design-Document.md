@@ -70,7 +70,7 @@ Gravity switches - 2d
 Objectives - 3d  
 Menu and level select - 3d  
 Art and Animations - 5d  
-Level Design  - 9d
+Level Design  - 10d
 Automated Level Generation - 5d
 
 
@@ -83,13 +83,13 @@ Gravity Switches - 2d
 
 #### Week 2
 
-Menu and Level Select - 1d  
-Level Design - 4d
+
+Automated Level Generation - 5d  
+If level generation turns out well, will reschedule week 3 for improvements
 
 #### Week 3
 
-Automated Level Generation - 5d  
-If level generation turns out well, will reschedule week 5 for improvements
+Level Design - 5d
 
 #### Week 4
 
