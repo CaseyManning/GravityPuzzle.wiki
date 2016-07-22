@@ -1,5 +1,7 @@
 ### Art credits
 
+---
+
 Buttons by StumpyStrust from opengameart.org
 
 Background by BSGStudio from all-free-download.com
