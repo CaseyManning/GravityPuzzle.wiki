@@ -1,4 +1,4 @@
-#### Art credits
+### Art credits
 
 Buttons by StumpyStrust from opengameart.org
 
