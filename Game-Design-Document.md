@@ -85,7 +85,6 @@ Gravity Switches - 2d
 
 
 Automated Level Generation - 5d  
-If level generation turns out well, will reschedule week 3 for improvements
 
 #### Week 3
 
